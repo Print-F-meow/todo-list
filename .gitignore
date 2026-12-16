@@ -1,0 +1,10 @@
+# 系统生成的无用缓存文件
+Thumbs.db
+.DS_Store
+
+# 临时文件与日志
+*.tmp
+*.log
+
+# 存放密码或 API Key 的本地配置文件（千万不要上传到 GitHub）
+.env
