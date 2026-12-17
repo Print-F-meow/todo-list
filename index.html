@@ -108,6 +108,20 @@
       color: #94a3b8;
     }
 
+    .delete-btn {
+      border: none;
+      background: #fee2e2;
+      color: #dc2626;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .delete-btn:hover {
+      background: #fecaca;
+    }
+
     .empty {
       text-align: center;
       color: #94a3b8;
@@ -169,7 +183,18 @@
 
         left.appendChild(checkbox);
         left.appendChild(span);
+
+        const delBtn = document.createElement("button");
+        delBtn.className = "delete-btn";
+        delBtn.textContent = "删除";
+        delBtn.addEventListener("click", () => {
+          todos.splice(index, 1);
+          saveTodos();
+          render();
+        });
+
         li.appendChild(left);
+        li.appendChild(delBtn);
         todoList.appendChild(li);
       });
     }
